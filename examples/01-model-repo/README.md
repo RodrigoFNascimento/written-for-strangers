@@ -6,6 +6,8 @@ A tiny HTTP API that turns long URLs into short codes and redirects them back.
 > teach your team*. The API is deliberately small; the point is everything around it: how a
 > repo can give every contributor (a stranger, a new teammate, or an AI agent) the context
 > they need without a meeting.
+>
+> New here? [Take the guided tour](../README.md) of what each file is for.
 
 ## What it does
 

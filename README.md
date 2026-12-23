@@ -17,6 +17,8 @@ context every single time.
 |---|---|---|
 | [01-model-repo](examples/01-model-repo) | A small URL shortener API with everything a contributor needs around the code: README, CONTRIBUTING, GLOSSARY, `docs/` with ADRs, CHANGELOG, AGENTS.md, issue and PR templates, CODEOWNERS, and CI that runs on every pull request. Missing XML docs fail the build. Missing OpenAPI descriptions fail the tests. | `dotnet test examples/01-model-repo/UrlShortener.slnx` |
 
+New to the model repo? Take the [guided tour](examples/README.md) of what each file is for.
+
 The model repo is self-contained. Copy the folder as a starting point for your own
 repository. To try the API, run `dotnet run --project examples/01-model-repo/src/UrlShortener`.
 
